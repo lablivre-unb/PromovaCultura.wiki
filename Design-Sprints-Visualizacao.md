@@ -37,3 +37,4 @@
 20. Risco de longa data para manter
 
 # Mapa de uso
+![Mapa de Uso](https://user-images.githubusercontent.com/13748586/37730748-391ebc92-2d1f-11e8-8ef5-f1efc9fe11e4.jpg)
