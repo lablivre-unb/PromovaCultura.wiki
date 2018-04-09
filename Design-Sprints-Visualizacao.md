@@ -39,3 +39,6 @@
 # Mapa de uso
 ![Mapa de Uso](https://user-images.githubusercontent.com/13748586/37730748-391ebc92-2d1f-11e8-8ef5-f1efc9fe11e4.jpg)
 ![Fluxo escolhido para detalhamento/ideação](https://user-images.githubusercontent.com/13748586/37731370-a85de01e-2d20-11e8-8e7e-ea1d94f3db91.JPG)
+
+# Esboços de solução
+Ver material nas épicas: [Visualização dos Projetos](https://github.com/lappis-unb/PromovaCultura/issues/6), [Indicadores culturais](https://github.com/lappis-unb/PromovaCultura/issues/5) e [Timeline](https://github.com/lappis-unb/PromovaCultura/issues/4).
