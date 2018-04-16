@@ -29,6 +29,8 @@
 * Jornalistas
 
 ## Mapa de uso
-
+![](https://user-images.githubusercontent.com/13748586/38825310-86608a2c-4182-11e8-9dfe-ed186acedb4f.jpg)
+![](https://user-images.githubusercontent.com/13748586/38825315-8b21d5ca-4182-11e8-822a-f191cc7427a9.jpg)
+![](https://user-images.githubusercontent.com/13748586/38825318-8cf26fae-4182-11e8-84e2-c41af947d9f9.jpg)
 
 ## Esboços de solução
