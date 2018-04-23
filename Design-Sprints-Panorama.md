@@ -34,3 +34,4 @@
 ![](https://user-images.githubusercontent.com/13748586/38825318-8cf26fae-4182-11e8-84e2-c41af947d9f9.jpg)
 
 ## Esboços de solução
+Ver material nas épicas: [Home](https://github.com/lappis-unb/PromovaCultura/issues/7), [Mapa](https://github.com/lappis-unb/PromovaCultura/issues/9) e [Índice de impacto](https://github.com/lappis-unb/PromovaCultura/issues/10).
