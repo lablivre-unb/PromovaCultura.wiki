@@ -8,10 +8,10 @@ Nome | Licença | Compatibilidade com GPL
 [Kartograph](http://kartograph.org/) | LGPL / MIT | Sim
 [KnightLab (Timeline/Mapa)](http://timeline.knightlab.com/#examples) | MPL 2 | Sim
 [AMCharts](https://www.amcharts.com/demos/) | Pago | Não
+[Leaflet](http://leafletjs.com/examples/choropleth/) | Copyright (All rights reserved) | A confirmar
+[Polymaps](http://polymaps.org/) | Copyright (All rights reserved) | A confirmar
 [Código de mapa](https://codepen.io/fabiogoodoy/pen/wgipx) | Sem licença | - 
 [Maujor](http://maujorsvg.com.br/mapabrasil/) | Sem licença | A confirmar
-[Leaflet](http://leafletjs.com/examples/choropleth/) | Copyright | A confirmar
-[Polymaps](http://polymaps.org/) | Copyright (All rights reserved) | A confirmar
 [ChartJS](https://www.chartjs.org/) | | 
 []() | | 
 
