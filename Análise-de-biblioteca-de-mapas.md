@@ -1,3 +1,22 @@
+
+Nome | Licença | Compatibilidade com GPL
+ --- | --- | --- 
+[Chartkick](https://www.chartkick.com/) | MIT | Sim
+[Google Charts](https://developers.google.com/chart/interactive/docs/gallery/geochart) | Apache 2  | Sim 
+[JQuery Mapel](https://rawgit.com/neveldo/jQuery-Mapael/master/examples/advanced/dataviz_example.html) | MIT | Sim
+[D3js](https://d3js.org/) | 3-clause BSD | Sim
+[Kartograph](http://kartograph.org/) | LGPL / MIT | Sim
+[KnightLab (Timeline/Mapa)](http://timeline.knightlab.com/#examples) | MPL 2 | Sim
+[AMCharts](https://www.amcharts.com/demos/) | Pago | Não
+[Código de mapa](https://codepen.io/fabiogoodoy/pen/wgipx) | Sem licença | - 
+[Maujor](http://maujorsvg.com.br/mapabrasil/) | Sem licença | A confirmar
+[Leaflet](http://leafletjs.com/examples/choropleth/) | Copyright | A confirmar
+[Polymaps](http://polymaps.org/) | Copyright (All rights reserved) | A confirmar
+[ChartJS](https://www.chartjs.org/) | | 
+[]() | | 
+
+
+
 # Polymaps
 
 http://polymaps.org/
