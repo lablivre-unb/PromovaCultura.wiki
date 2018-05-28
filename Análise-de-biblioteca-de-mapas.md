@@ -13,138 +13,21 @@ Nome | Licença | Compatibilidade com GPL
 [Código de mapa](https://codepen.io/fabiogoodoy/pen/wgipx) | Sem licença | - 
 [Maujor](http://maujorsvg.com.br/mapabrasil/) | Sem licença | A confirmar
 [ChartJS](https://www.chartjs.org/) | | 
-[]() | | 
+[JsMaps](https://jsmaps.io/) | MIT | Sim
 
 
+# Considerações
 
-# Polymaps
+## JsMaps
 
-http://polymaps.org/
+Essa biblioteca foi utilizada na [_issue_ de implementar a ilustração do mapa do Brasil](https://github.com/lappis-unb/PromovaCultura/issues/16). Como pontos positivos dessa experiência, pode-se destacar:
 
-## Licença
+* Boa documentação ([fórum](https://jsmaps.io/forum/technical-support/), por exemplo, contém vários tópicos interessantes)
+* Bom uso de atributos que facilitam:
+  * Criar regiões incluindo os estados
+  * Colorir estados ou regiões individualmente
+  * Colorir de forma diferenciada quando houver hover
+  * _Hooks_ que facilitam associar ações ao clique no mapa
+  * Inserir ícones no mapa com tamanhos diferenciados
 
-* Copyright ?? (All rights reserved)
-
-### Compatível ?
-
-* A confirmar
-
-# jQuery Mapael
-
-https://rawgit.com/neveldo/jQuery-Mapael/master/examples/advanced/dataviz_example.html
-
-## Licença
-
-* MIT
-
-### Compatível ?
-
-* Sim
-
-# D3Js
-
-https://d3js.org/
-
-## Licença
-
-* 3-clause BSD
-
-### Compatível ?
-
-* Sim
-
-# Kartograph
-
-http://kartograph.org/
-
-## Licença
-
-* LGPL / MIT 
-
-### Compatível ?
-
-* Sim
-
-# Leaflet
-
-http://leafletjs.com/examples/choropleth/
-
-## Licença
-
-* Copyright 
-
-### Compatível ?
-
-* A confirmar
-
-# KnightLab (Timeline/Mapa)
-
-http://timeline.knightlab.com/#examples
-
-## Licença
-
-* MPL 2
-
-### Compatível ?
-
-* Sim
-
-# AMCharts
-
-https://www.amcharts.com/demos/
-
-## Licença
-
-* Pago
-
-## Licença
-
-# Código de mapa
-
-https://codepen.io/fabiogoodoy/pen/wgipx
-
-## Licença
-
-* Sem licença
-
-# Maujor
-
-http://maujorsvg.com.br/mapabrasil/
-
-## Licença
-
-* sem licença
-
-# ChartJS
-
-https://www.chartjs.org/
-
-## Licença
-
-* - 
-
-### Compatível ?
-
-* A confirmar
-
-# Google Charts
-
-https://developers.google.com/chart/interactive/docs/gallery/geochart
-
-## Licença
-
-* Apache 2 
-
-### Compatível ?
-
-* Sim
-
-# ChartKick
-
-https://www.chartkick.com/
-
-* MIT 
-
-### Compatível ?
-
-* Sim
+Todas essas características já foram o suficiente para suprir o escopo da _issue_. Não foram observados pontos negativos notáveis sobre o uso dessa biblioteca.
