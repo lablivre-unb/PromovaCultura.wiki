@@ -1,3 +1,20 @@
+# Sprint 8
+28/05/2018 à 10/06/2018
+
+### Resultados
+- Mapa integrado plotando dados reais! Bem antes do previsto!!!
+
+### O que aprendemos
+- Devemos evitar de aplicar esforços em mudanças na API-SALIC sem uma visão de longo prazo. Precisamos avaliar o melhor custo-benefício entre alterar a API ou usar dados "mock".
+- Funciona melhor quando trabalhamos todos na mesma feature
+- 
+
+### Só para registrar
+- Trabalhar no fim de semana é uma exceção que não deve se tornar uma prática.
+- Procurar quebrar issues em UF e Região
+
+
+
 # Sprint 7
 14/05/2018 à 27/05/2018
 
