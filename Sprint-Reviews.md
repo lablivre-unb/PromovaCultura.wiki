@@ -1,3 +1,18 @@
+# Sprint 9
+11/06/2018 à 25/06/2018
+
+### Resultados
+- Mapa plotando por região
+- Legendas criadas, faltando alguns ajustes
+- Novas escalas criadas
+
+### O que aprendemos
+- Ler a issue TODA a vez que for começar a trabalhar nela
+
+### Só para registrar
+- Já começamos a reorganizar os diretórios
+
+
 # Sprint 8
 28/05/2018 à 10/06/2018
 
