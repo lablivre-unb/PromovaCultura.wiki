@@ -28,14 +28,16 @@ Roadmap do DevOps para experimentação contínua
   - We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
   - ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
 
-1. Test A/B
+### 1. Test A/B
+
 - Entender em qual contexto será utilizado (Quantidade de usuários, tamanho da mudança do projeto, quantas frentes...)
 Tipos: 
 - Classic - Mesma URL
 - Split test - Diferentes URL's 
 - MVT (Multivariate) - Mais de dois tipos de testes (a/b/c/d/...)
 
-2. Dados (Complementares)
+### 2. Dados (Complementares)
+
 Dados Qualitativos
 - Entende o porque do comportamento do usuário a partir da observação do mesmo
 
