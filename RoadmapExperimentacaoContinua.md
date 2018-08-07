@@ -67,3 +67,9 @@ Qualidade em uso é basicamente o resultado de algumas características que se d
 - Reability
 - Usability
 - Efficiency 
+
+### Comentários sobre a leitura dos papers
+
+#### Paper: The Evolution of Continuous Experimentation in Software Product Development (MS)
+
+Joenio: o paper contribui muito mais com um modelo para evolução da experimentação contínua do que com um modelo para aplicar ou iniciar na experimentação contínua, é muito útil para guiar como montar equipes, distribuir responsabilidades, como evolui os papeis da cada participante dentro de uma equipe multi-disciplinar de experimentação.
