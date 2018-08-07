@@ -73,3 +73,5 @@ Qualidade em uso é basicamente o resultado de algumas características que se d
 #### Paper: The Evolution of Continuous Experimentation in Software Product Development (MS)
 
 Joenio: o paper contribui muito mais com um modelo para evolução da experimentação contínua do que com um modelo para aplicar ou iniciar na experimentação contínua, é muito útil para guiar como montar equipes, distribuir responsabilidades, como evolui os papeis da cada participante dentro de uma equipe multi-disciplinar de experimentação.
+
+Guilherme: Colaboração para uma noção geral de como funciona uma evolução da experimentação contínua, percebendo como foi implantado nas grandes empresas (MS), baby steps. Há uma contribuição geral com a organização e estruturação dos times e das responsabilidades das pessoas. 
