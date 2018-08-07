@@ -31,6 +31,7 @@ Roadmap do DevOps para experimentação contínua
 ### 1. Test A/B
 
 - Entender em qual contexto será utilizado (Quantidade de usuários, tamanho da mudança do projeto, quantas frentes...)
+
 Tipos: 
 - Classic - Mesma URL
 - Split test - Diferentes URL's 
@@ -50,15 +51,14 @@ Como medir:
 - scroll map
 - Sumo (Exemplo de ferramenta)
 
-Dados quantitativos
-ISO 25010 (Qualidade em uso)
+Dados quantitativos - ISO 25010 (Qualidade em uso)
 - Effectiveness
 - Efficiency
 - Satisfaction
--Usefulness
--Trust
--Pleasure
--Comfort
+- Usefulness
+- Trust
+- Pleasure
+- Comfort
 - Freedom from risk
 - Context coverage
 
