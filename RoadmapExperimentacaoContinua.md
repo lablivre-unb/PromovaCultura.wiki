@@ -1,5 +1,6 @@
 Roadmap do DevOps para experimentação contínua
 ----------------------------------------------------------------------
+
 - Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
 - Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
 - Investigar como aletatorizar a amostra de usuários (sessão ativa na internet)
@@ -13,22 +14,19 @@ Roadmap do DevOps para experimentação contínua
 - Alteração do Pipeline do EJ para se adaptar aos diferentes deploys
 - Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
 - Material de estudo (estatistica descritiva, experimento controlado, continuous devel/experimentation, )
-Characterizing DevOps by Hearing Multiple Voices
-Web Engineering - Springer - Capitulo 12 (estatística descritiva)
-Empirical Practice in Software Engineering
-Characterizing Experimentation in Continuous Deployment: a Case Study on Bing (MS)
-The RIGHT model for Continuous Experimentation
-Devops: A Software Revolution in the Making?
-Controlled experiments on the web: survey and practical guide
-Overlapping Experiment Infrastructure: More, Better, Faster Experimentation (Google)
-https://github.com/facebook/planout (Facebook)
-Validating Software Metrics: A Spectrum of Philosophies
-The Evolution of Continuous Experimentation in Software Product Development (MS) - http://fabijan.info/papers/ICSE17_TheEvolutionOfCE_preprint.pdf
-lido: joenio, comentário geral: o paper contribui muito mais com um modelo para evolução da experimentação contínua do que com um modelo para aplicar ou iniciar na experimentação contínua, é muito útil para guiar como montar equipes, distribuir responsabilidades, como evolui os papeis da cada participante dentro de uma equipe multi-disciplinar de experimentação
-We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
-ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
-
-
+  - Characterizing DevOps by Hearing Multiple Voices
+  - Web Engineering - Springer - Capitulo 12 (estatística descritiva)
+  - Empirical Practice in Software Engineering
+  - Characterizing Experimentation in Continuous Deployment: a Case Study on Bing (MS)
+  - The RIGHT model for Continuous Experimentation
+  - Devops: A Software Revolution in the Making?
+  - Controlled experiments on the web: survey and practical guide
+  - Overlapping Experiment Infrastructure: More, Better, Faster Experimentation (Google)
+  - https://github.com/facebook/planout (Facebook)
+  - Validating Software Metrics: A Spectrum of Philosophies
+  - The Evolution of Continuous Experimentation in Software Product Development (MS) - http://fabijan.info/papers/ICSE17_TheEvolutionOfCE_preprint.pdf
+  - We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
+  - ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
 
 1. Test A/B
 - Entender em qual contexto será utilizado (Quantidade de usuários, tamanho da mudança do projeto, quantas frentes...)
