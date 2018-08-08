@@ -12,6 +12,7 @@
 
 - Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
 - Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
+  * (com planout isto não é necessário)
 - Investigar como aletatorizar a amostra de usuários (sessão ativa na internet)
 - Investigar infra MinC para deploy das diferentes versões
 - Onde/Como realizar deploy(lappis, minc?)?
