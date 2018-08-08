@@ -14,6 +14,7 @@
 - Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
   * (com planout isto não é necessário)
 - Investigar como aletatorizar a amostra de usuários (sessão ativa na internet)
+  * (com o planout isto já tá resolvido, ele faz esse balenceamento)
 - Investigar infra MinC para deploy das diferentes versões
 - Onde/Como realizar deploy(lappis, minc?)?
 - Processo de homologacao de de issue (início do pipeline)
