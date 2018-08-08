@@ -9,7 +9,6 @@
 ----------------------------------------------------------------------
 
 # 1. Roadmap do DevOps para experimentação contínua
-----------------------------------------------------------------------
 
 - Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
 - Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
@@ -39,7 +38,6 @@
 
 
 # 2. Estudo teste A/B
-----------------------------------------------------------------------
 
 ### 2.1. Test A/B
 
@@ -77,7 +75,6 @@ Qualidade em uso é basicamente o resultado de algumas características que se d
 - Efficiency 
 
 # 3. Comentários sobre a leitura dos papers
-----------------------------------------------------------------------
 
 #### 3.1. Paper: The Evolution of Continuous Experimentation in Software Product Development (MS)
 
