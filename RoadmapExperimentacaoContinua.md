@@ -20,9 +20,12 @@
 - Processo de homologacao de de issue (início do pipeline)
 - Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo.
   * (planout toma conta disso)
-- Organizar repo para EC
-- Alteração do Pipeline do EJ para se adaptar aos diferentes deploys
+- Organizar repo para Experimentação Contínua
+  * (a partir do proximo ciclo vamos começar a participar do planning da equipe)
+- Alteração do Pipeline default do Lappis para se adaptar aos diferentes deploys
+  * (considerando planout não isso é necessário)
 - Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
+  * (isto será feito após fechar as seguintes questões: rancher2 e test ab)
 - Material de estudo (estatistica descritiva, experimento controlado, continuous devel/experimentation, )
   - Characterizing DevOps by Hearing Multiple Voices
   - Web Engineering - Springer - Capitulo 12 (estatística descritiva)
