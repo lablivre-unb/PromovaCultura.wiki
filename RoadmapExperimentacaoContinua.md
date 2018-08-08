@@ -19,6 +19,7 @@
 - Onde/Como realizar deploy(lappis, minc?)?
 - Processo de homologacao de de issue (início do pipeline)
 - Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo.
+  * (planout toma conta disso)
 - Organizar repo para EC
 - Alteração do Pipeline do EJ para se adaptar aos diferentes deploys
 - Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
