@@ -1,4 +1,14 @@
-Roadmap do DevOps para experimentação contínua
+# Sumário
+[1. Roadmap do DevOps para experimentação contínua](#1-roadmap-do-devops-para-experimentação-contínua)
+
+[2. Estudo teste A/B](#2-estudo-teste-ab)
+
+[3. Comentários sobre a leitura dos papers](#3-comentários-sobre-a-leitura-dos-papers)
+
+
+----------------------------------------------------------------------
+
+# 1. Roadmap do DevOps para experimentação contínua
 ----------------------------------------------------------------------
 
 - Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
@@ -9,8 +19,6 @@ Roadmap do DevOps para experimentação contínua
 - Processo de homologacao de de issue (início do pipeline)
 - Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo.
 - Organizar repo para EC
-
-
 - Alteração do Pipeline do EJ para se adaptar aos diferentes deploys
 - Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
 - Material de estudo (estatistica descritiva, experimento controlado, continuous devel/experimentation, )
@@ -29,11 +37,15 @@ Roadmap do DevOps para experimentação contínua
   - ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
   - [Designing and Deploying Online Field Experiments](https://arxiv.org/pdf/1409.3174v1.pdf)
 
-### 1. Test A/B
+
+# 2. Estudo teste A/B
+----------------------------------------------------------------------
+
+### 2.1. Test A/B
 
 - Entender em qual contexto será utilizado (Quantidade de usuários, tamanho da mudança do projeto, quantas frentes...)
 
-### 2. Dados (Complementares)
+### 2.2. Dados (Complementares)
 
 Dados Qualitativos
 - Entende o porque do comportamento do usuário a partir da observação do mesmo
@@ -64,9 +76,10 @@ Qualidade em uso é basicamente o resultado de algumas características que se d
 - Usability
 - Efficiency 
 
-### Comentários sobre a leitura dos papers
+# 3. Comentários sobre a leitura dos papers
+----------------------------------------------------------------------
 
-#### Paper: The Evolution of Continuous Experimentation in Software Product Development (MS)
+#### 3.1. Paper: The Evolution of Continuous Experimentation in Software Product Development (MS)
 
 Joenio: o paper contribui muito mais com um modelo para evolução da experimentação contínua do que com um modelo para aplicar ou iniciar na experimentação contínua, é muito útil para guiar como montar equipes, distribuir responsabilidades, como evolui os papeis da cada participante dentro de uma equipe multi-disciplinar de experimentação.
 
