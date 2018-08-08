@@ -10,22 +10,24 @@
 
 # 1. Roadmap do DevOps para experimentação contínua
 
-- Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
-- Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
+- 1.1 Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
+- 1.2 Organizar repo para Experimentação Contínua
+  * (a partir do proximo ciclo vamos começar a participar do planning da equipe. Ex: Quebrar issue (Primeira ação) e estrutura de diretório)
+- 2. Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
   * (com planout isto não é necessário)
-- Investigar como aletatorizar a amostra de usuários (sessão ativa na internet)
+- 3. Investigar como aletatorizar a amostra de usuários (sessão ativa na internet)
   * (com o planout isto já tá resolvido, ele faz esse balenceamento)
+- 4. Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo.
+  * (planout toma conta disso)
+- Alteração do Pipeline default do Lappis para se adaptar aos diferentes deploys
+  * (Após o final do ciclo, decidir se haverá a necessidade de instalação de uma nova ferramenta, a qual faça uma mínima alteração no ciclo de vida do pipeline)
+- Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
+  * (isto será feito após fechar as seguintes questões: rancher2 e test ab)
+
 - Investigar infra MinC para deploy das diferentes versões
 - Onde/Como realizar deploy(lappis, minc?)?
 - Processo de homologacao de de issue (início do pipeline)
-- Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo.
-  * (planout toma conta disso)
-- Organizar repo para Experimentação Contínua
-  * (a partir do proximo ciclo vamos começar a participar do planning da equipe)
-- Alteração do Pipeline default do Lappis para se adaptar aos diferentes deploys
-  * (considerando planout não isso é necessário)
-- Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
-  * (isto será feito após fechar as seguintes questões: rancher2 e test ab)
+
 - Material de estudo (estatistica descritiva, experimento controlado, continuous devel/experimentation, )
   - Characterizing DevOps by Hearing Multiple Voices
   - Web Engineering - Springer - Capitulo 12 (estatística descritiva)
