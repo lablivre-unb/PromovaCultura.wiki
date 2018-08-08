@@ -21,21 +21,17 @@ Roadmap do DevOps para experimentação contínua
   - The RIGHT model for Continuous Experimentation
   - Devops: A Software Revolution in the Making?
   - Controlled experiments on the web: survey and practical guide
-  - Overlapping Experiment Infrastructure: More, Better, Faster Experimentation (Google)
-  - https://github.com/facebook/planout (Facebook)
+  - [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation (Google)](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36500.pdf)
+  - [PlanOut Language (Facebook)](https://github.com/facebook/planout)
   - Validating Software Metrics: A Spectrum of Philosophies
-  - The Evolution of Continuous Experimentation in Software Product Development (MS) - http://fabijan.info/papers/ICSE17_TheEvolutionOfCE_preprint.pdf
+  - [The Evolution of Continuous Experimentation in Software Product Development (MS)](http://fabijan.info/papers/ICSE17_TheEvolutionOfCE_preprint.pdf)
   - We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
   - ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
+  - [Designing and Deploying Online Field Experiments](https://arxiv.org/pdf/1409.3174v1.pdf)
 
 ### 1. Test A/B
 
 - Entender em qual contexto será utilizado (Quantidade de usuários, tamanho da mudança do projeto, quantas frentes...)
-
-Tipos: 
-- Classic - Mesma URL
-- Split test - Diferentes URL's 
-- MVT (Multivariate) - Mais de dois tipos de testes (a/b/c/d/...)
 
 ### 2. Dados (Complementares)
 
@@ -45,11 +41,11 @@ Dados Qualitativos
 Como medir:
 - Qualaroo - Ferramenta para pesquisas pequenas 
 - HeatMap - Mapa de calor
-- Engajamento
-- Ações
-- Local de atenção do usuário
-- scroll map
-- Sumo (Exemplo de ferramenta)
+    - Engajamento
+    - Ações
+    - Local de atenção do usuário
+    - scroll map
+    - Sumo (Exemplo de ferramenta)
 
 Dados quantitativos - ISO 25010 (Qualidade em uso)
 - Effectiveness
