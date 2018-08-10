@@ -11,21 +11,31 @@
 # 1. Roadmap do DevOps para experimentação contínua
 
 - 1.1 Investigar ferramenta para realizar teste estatístico
-  * Finalizar instalação do Rancher 2 com Kubernetes
-  * Estudar funcionamento do Kubernetes com foco em Testes A/B
-  * Estudar outras possibilidades além do Kubernetes e compará-las
-  * Analisar casos de Experimentação Contínua e como estão sendo aplicados
+  * **Issue**: Finalizar instalação do Rancher 2 com Kubernetes
+     * **Descrição**: Finalizar a instalação do rancher 2 e a migração dos serviços para o novo ambiente.
+  * **Issue**: Estudar funcionamento do Kubernetes com foco em Testes A/B
+     * **Descrição**:  Estudar o que o Kubernetes fornece para a estruturação e utilização dos Testes A/B diretamente na infra.
+  * **Issue**: Estudar outras possibilidades além do Kubernetes e compará-las
+     * **Descrição**: Pesquisar e estudar outras possibilidades além do Kubenetes + Rancher 2 que facilitam a aplicação da Experimentação Contínua. 
+  * **Issue**:Analisar casos de Experimentação Contínua e como estão sendo aplicados
+      * **Descrição**: Pesquisar casos onde a experimentação contínua foi aplicada e entender como foi utilizada e a suas consequências.
 
 - 1.2 Organizar repositório para Experimentação Contínua (definir GitLab ou GitHub)
-  * Estudar o pipeline de desenvolvimento do repositório do Promova
-  * Definir junto com o time a automatização do pipeline para Experimentação Contínua
-  * Modificar pipeline para se adaptar à Experimentação Contínua
+  * **Issue**: Estudar o pipeline de desenvolvimento do repositório do Promova
+     * **Descrição**: Entender como está funcionando o pipeline do projeto do Promova para uma possível adaptação.
+  * **Issue**: Definir junto com o time a automatização do pipeline para Experimentação Contínua
+      * **Descrição**: Após o estudo das ferramentas, definir uma possível atualização do pipeline para suporte da experimentação contínua juntamente com o time.
+  * **Issue**: Modificar pipeline para se adaptar à Experimentação Contínua
+      * **Descrição**: Adaptar o pipeline para suporte das ferramentas que serão utilizadas na fase da experimentação contínua.
 
 - 2 Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
-  * Estudar ferramenta PlanOut com base no redirecionamento dos usuários
-  * Testar aplicação PlanOut em ambiente de homologação
-  * Análisar se integração Kubernetes + Rancher 2 possibilita o redirecionamento de usuário
-
+  * **Issue**: Estudar ferramenta PlanOut com base no redirecionamento dos usuários.
+     * **Descrição**: Estudar a partir da sua documentação como é feito o redirecionamento dos usuários para uma _feature_ com diferentes características em uma mesma URL. 
+  * **Issue**: Testar aplicação PlanOut em ambiente de homologação.
+     * **Descrição**: Realizar um teste do redirecionamento em um ambiente controlado de homologação e analisar se realmente suprirá nossa necessidade.
+  * **Issue**: Análisar se integração Kubernetes + Rancher 2 possibilita o redirecionamento de usuário
+     **Descrição**: Pesquisar e estudar se a ferramenta do Rancher 2 + Kubernetes consegue nos auxiliar no redirecionamento dos usuários em uma mesma URL. Investigar se haverá a necessidade de uma altereação do Pipeline.
+ 
 - 3 Investigar como aletatorizar a amostra de usuários (sessão ativa na internet, com o planout isto já tá resolvido, ele faz esse balenceamento).
 
 - 4 Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo (planout toma conta disso).
