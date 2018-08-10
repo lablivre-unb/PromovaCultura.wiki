@@ -10,15 +10,26 @@
 
 # 1. Roadmap do DevOps para experimentação contínua
 
-- 1.1 Investigar ferramenta para realizar teste estatístico (Rancher 2, lib Stats Python, R....?)
-- 1.2 Organizar repo para Experimentação Contínua
-  * (a partir do proximo ciclo vamos começar a participar do planning da equipe. Ex: Quebrar issue (Primeira ação) e estrutura de diretório)
+- 1.1 Investigar ferramenta para realizar teste estatístico
+  * Finalizar instalação do Rancher 2 com Kubernetes
+  * Estudar funcionamento do Kubernetes com foco em Testes A/B
+  * Estudar outras possibilidades além do Kubernetes e compará-las
+  * Analisar casos de Experimentação Contínua e como estão sendo aplicados
+
+- 1.2 Organizar repositório para Experimentação Contínua (definir GitLab ou GitHub)
+  * Estudar o pipeline de desenvolvimento do repositório do Promova
+  * Definir junto com o time a automatização do pipeline para Experimentação Contínua
+  * Modificar pipeline para se adaptar à Experimentação Contínua
+
 - 2 Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
-  * (com planout isto não é necessário)
-- 3 Investigar como aletatorizar a amostra de usuários (sessão ativa na internet)
-  * (com o planout isto já tá resolvido, ele faz esse balenceamento)
-- 4 Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo.
-  * (planout toma conta disso)
+  * Estudar ferramenta PlanOut com base no redirecionamento dos usuários
+  * Testar aplicação PlanOut em ambiente de homologação
+  * Análisar se integração Kubernetes + Rancher 2 possibilita o redirecionamento de usuário
+
+- 3 Investigar como aletatorizar a amostra de usuários (sessão ativa na internet, com o planout isto já tá resolvido, ele faz esse balenceamento).
+
+- 4 Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo (planout toma conta disso).
+
 - 5 Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
   * (isto será feito após fechar as seguintes questões: rancher2 e test ab)
 - 6 Alteração do Pipeline default do Lappis para se adaptar aos diferentes deploys
