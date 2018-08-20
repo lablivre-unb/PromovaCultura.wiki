@@ -57,7 +57,8 @@
   - Devops: A Software Revolution in the Making?
   - Controlled experiments on the web: survey and practical guide
   - [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation (Google)](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36500.pdf)
-  - [PlanOut Language (Facebook)](https://github.com/facebook/planout)
+  - [Designing and Deploying Online Field Experiments](http://arxiv.org/pdf/1409.3174v1.pdf)
+    - [PlanOut Language (Facebook)](https://github.com/facebook/planout)
   - Validating Software Metrics: A Spectrum of Philosophies
   - [The Evolution of Continuous Experimentation in Software Product Development (MS)](http://fabijan.info/papers/ICSE17_TheEvolutionOfCE_preprint.pdf)
   - We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
