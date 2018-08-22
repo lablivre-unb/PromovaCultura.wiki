@@ -36,10 +36,12 @@
       * idem ao item acima
 
 - 2 Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
-  * **Issue**: Estudar ferramenta PlanOut com base no redirecionamento dos usuários.
-     * **Descrição**: Estudar a partir da sua documentação como é feito o redirecionamento dos usuários para uma _feature_ com diferentes características em uma mesma URL. 
-  * **Issue**: Testar aplicação PlanOut em ambiente de homologação.
-     * **Descrição**: Realizar um teste do redirecionamento em um ambiente controlado de homologação e analisar se realmente suprirá nossa necessidade.
+  * **Issue**: ~~Estudar ferramenta PlanOut com base no redirecionamento dos usuários.~~
+     * **Descrição**: ~~Estudar a partir da sua documentação como é feito o redirecionamento dos usuários para uma _feature_ com diferentes características em uma mesma URL.~~
+     * idem item abaixo
+  * **Issue**: ~~Testar aplicação PlanOut em ambiente de homologação.~~
+     * **Descrição**: ~~Realizar um teste do redirecionamento em um ambiente controlado de homologação e analisar se realmente suprirá nossa necessidade.~~
+     * https://gitlab.com/lappis-unb/experimentacao-continua/issues/5
   * **Issue**: Análisar se integração Kubernetes + Rancher 2 possibilita o redirecionamento de usuário
      **Descrição**: Pesquisar e estudar se a ferramenta do Rancher 2 + Kubernetes consegue nos auxiliar no redirecionamento dos usuários em uma mesma URL. Investigar se haverá a necessidade de uma altereação do Pipeline.
  
