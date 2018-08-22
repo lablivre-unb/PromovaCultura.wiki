@@ -70,21 +70,7 @@
   * https://gitlab.com/lappis-unb/experimentacao-continua/issues/8
 
 - Material de estudo (estatistica descritiva, experimento controlado, continuous devel/experimentation, )
-  - Characterizing DevOps by Hearing Multiple Voices
-  - Web Engineering - Springer - Capitulo 12 (estatística descritiva)
-  - Empirical Practice in Software Engineering
-  - Characterizing Experimentation in Continuous Deployment: a Case Study on Bing (MS)
-  - The RIGHT model for Continuous Experimentation
-  - Devops: A Software Revolution in the Making?
-  - Controlled experiments on the web: survey and practical guide
-  - [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation (Google)](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36500.pdf)
-  - [Designing and Deploying Online Field Experiments](http://arxiv.org/pdf/1409.3174v1.pdf)
-    - [PlanOut Language (Facebook)](https://github.com/facebook/planout)
-  - Validating Software Metrics: A Spectrum of Philosophies
-  - [The Evolution of Continuous Experimentation in Software Product Development (MS)](http://fabijan.info/papers/ICSE17_TheEvolutionOfCE_preprint.pdf)
-  - We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
-  - ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
-  - [Designing and Deploying Online Field Experiments](https://arxiv.org/pdf/1409.3174v1.pdf)
+  * (movido para: https://gitlab.com/lappis-unb/experimentacao-continua/wikis/PapersReview)
 
 # 2. Estudo teste A/B
 
