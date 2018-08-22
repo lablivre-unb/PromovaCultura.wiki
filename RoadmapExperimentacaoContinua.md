@@ -42,12 +42,15 @@
   * **Issue**: ~~Testar aplicação PlanOut em ambiente de homologação.~~
      * **Descrição**: ~~Realizar um teste do redirecionamento em um ambiente controlado de homologação e analisar se realmente suprirá nossa necessidade.~~
      * https://gitlab.com/lappis-unb/experimentacao-continua/issues/5
-  * **Issue**: Análisar se integração Kubernetes + Rancher 2 possibilita o redirecionamento de usuário
-     **Descrição**: Pesquisar e estudar se a ferramenta do Rancher 2 + Kubernetes consegue nos auxiliar no redirecionamento dos usuários em uma mesma URL. Investigar se haverá a necessidade de uma altereação do Pipeline.
+  * **Issue**: ~~Análisar se integração Kubernetes + Rancher 2 possibilita o redirecionamento de usuário~~
+     * **Descrição**: ~~Pesquisar e estudar se a ferramenta do Rancher 2 + Kubernetes consegue nos auxiliar no redirecionamento dos usuários em uma mesma URL. Investigar se haverá a necessidade de uma altereação do Pipeline.~~
+     * isso será resolvido durante os testes e estudos do planout, já temos issues acima cobrindo essa necessidade
  
-- 3 Investigar como aletatorizar a amostra de usuários (sessão ativa na internet, com o planout isto já tá resolvido, ele faz esse balenceamento).
+- 3 ~~Investigar como aletatorizar a amostra de usuários (sessão ativa na internet, com o planout isto já tá resolvido, ele faz esse balenceamento).~~
+  * https://gitlab.com/lappis-unb/experimentacao-continua/issues/5
 
-- 4 Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo (planout toma conta disso).
+- 4 ~~Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo (planout toma conta disso).~~
+  * https://gitlab.com/lappis-unb/experimentacao-continua/issues/5
 
 - 5 Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
   * (isto será feito após fechar as seguintes questões: rancher2 e test ab)
