@@ -31,8 +31,9 @@
   * **Issue**: ~~Definir junto com o time a automatização do pipeline para Experimentação Contínua~~
       * **Descrição**: ~~Após o estudo das ferramentas, definir uma possível atualização do pipeline para suporte da experimentação contínua juntamente com o time.~~
       * https://gitlab.com/lappis-unb/experimentacao-continua/issues/4
-  * **Issue**: Modificar pipeline para se adaptar à Experimentação Contínua
-      * **Descrição**: Adaptar o pipeline para suporte das ferramentas que serão utilizadas na fase da experimentação contínua.
+  * **Issue**: ~~Modificar pipeline para se adaptar à Experimentação Contínua~~
+      * **Descrição**: ~~Adaptar o pipeline para suporte das ferramentas que serão utilizadas na fase da experimentação contínua.~~
+      * idem ao item acima
 
 - 2 Investigar como redirecionar o usuário para as diferentes versões? Numa mesma URL.
   * **Issue**: Estudar ferramenta PlanOut com base no redirecionamento dos usuários.
