@@ -17,10 +17,12 @@
   * **Issue**: ~~Estudar funcionamento do Kubernetes com foco em Testes A/B~~
      * **Descrição**: ~~Estudar o que o Kubernetes fornece para a estruturação e utilização dos Testes A/B diretamente na infra.~~
      * https://gitlab.com/lappis-unb/experimentacao-continua/issues/2
-  * **Issue**: Estudar outras possibilidades além do Kubernetes e compará-las
-     * **Descrição**: Pesquisar e estudar outras possibilidades além do Kubenetes + Rancher 2 que facilitam a aplicação da Experimentação Contínua. 
-  * **Issue**:Analisar casos de Experimentação Contínua e como estão sendo aplicados
-      * **Descrição**: Pesquisar casos onde a experimentação contínua foi aplicada e entender como foi utilizada e a suas consequências.
+  * **Issue**: ~~Estudar outras possibilidades além do Kubernetes e compará-las~~
+     * **Descrição**: ~~Pesquisar e estudar outras possibilidades além do Kubenetes + Rancher 2 que facilitam a aplicação da Experimentação Contínua.~~
+     * Não é necessário uma issue explicita aqui, isso será feito de maneira natural ao longo das outras issues.
+  * **Issue**: ~~Analisar casos de Experimentação Contínua e como estão sendo aplicados~~
+      * **Descrição**: ~~Pesquisar casos onde a experimentação contínua foi aplicada e entender como foi utilizada e a suas consequências.~~
+      * https://gitlab.com/lappis-unb/experimentacao-continua/issues/3
 
 - 1.2 Organizar repositório para Experimentação Contínua (definir GitLab ou GitHub)
   * **Issue**: Estudar o pipeline de desenvolvimento do repositório do Promova
