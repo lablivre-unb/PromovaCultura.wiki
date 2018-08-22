@@ -52,13 +52,22 @@
 - 4 ~~Como coletar os dados de usuários acessando versão X e versão Y, diferenciar os acessos de cada versao para possibilitar análise de cada subgrupo (planout toma conta disso).~~
   * https://gitlab.com/lappis-unb/experimentacao-continua/issues/5
 
-- 5 Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )
-  * (isto será feito após fechar as seguintes questões: rancher2 e test ab)
-- 6 Alteração do Pipeline default do Lappis para se adaptar aos diferentes deploys
-  * (Após o final do ciclo, decidir se haverá a necessidade de instalação de uma nova ferramenta, a qual faça uma mínima alteração no ciclo de vida do pipeline)
-- 7.1 Investigar infra MinC para deploy das diferentes versões
-- 7.2 Onde/Como realizar deploy(lappis, minc?)?
-- 7.3 Processo de homologacao de de issue (início do pipeline)
+- 5 ~~Estudo de ferramentas de coleta de métricas (Prometheus? Piwik, Awstats, Nagios, Icinga, Zabbix .... )~~
+  * ~~(isto será feito após fechar as seguintes questões: rancher2 e test ab)~~
+  * https://gitlab.com/lappis-unb/experimentacao-continua/issues/6
+
+- 6 ~~Alteração do Pipeline default do Lappis para se adaptar aos diferentes deploys~~
+  * ~~(Após o final do ciclo, decidir se haverá a necessidade de instalação de uma nova ferramenta, a qual faça uma mínima alteração no ciclo de vida do pipeline)~~
+  * isso será um passo natural pois iremos aplicar e testar EC em todas as frentes onde for possível
+
+- 7.1 ~~Investigar infra MinC para deploy das diferentes versões~~
+  * https://gitlab.com/lappis-unb/experimentacao-continua/issues/7
+
+- 7.2 ~~Onde/Como realizar deploy(lappis, minc?)?~~
+  * primeiro passo é deploy na nossa infra, a issue acima já cuida do lado do minc
+
+- 7.3 ~~Processo de homologacao de de issue (início do pipeline)~~
+  * https://gitlab.com/lappis-unb/experimentacao-continua/issues/8
 
 - Material de estudo (estatistica descritiva, experimento controlado, continuous devel/experimentation, )
   - Characterizing DevOps by Hearing Multiple Voices
@@ -76,7 +85,6 @@
   - We’re Doing It Live: A Multi-Method Empirical Study on Continuous Experimentation
   - ISO 25010 - Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models
   - [Designing and Deploying Online Field Experiments](https://arxiv.org/pdf/1409.3174v1.pdf)
-
 
 # 2. Estudo teste A/B
 
@@ -117,8 +125,4 @@ Qualidade em uso é basicamente o resultado de algumas características que se d
 
 # 3. Comentários sobre a leitura dos papers
 
-#### 3.1. Paper: The Evolution of Continuous Experimentation in Software Product Development (MS)
-
-Joenio: o paper contribui muito mais com um modelo para evolução da experimentação contínua do que com um modelo para aplicar ou iniciar na experimentação contínua, é muito útil para guiar como montar equipes, distribuir responsabilidades, como evolui os papeis da cada participante dentro de uma equipe multi-disciplinar de experimentação.
-
-Guilherme: Colaboração para uma noção geral de como funciona uma evolução da experimentação contínua, percebendo como foi implantado nas grandes empresas (MS), baby steps. Há uma contribuição geral com a organização e estruturação dos times e das responsabilidades das pessoas. 
+(movido para: https://gitlab.com/lappis-unb/experimentacao-continua/wikis/PapersReview)
