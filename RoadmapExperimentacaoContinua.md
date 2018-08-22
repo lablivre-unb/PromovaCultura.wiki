@@ -88,40 +88,7 @@
 
 # 2. Estudo teste A/B
 
-### 2.1. Test A/B
-
-- Entender em qual contexto será utilizado (Quantidade de usuários, tamanho da mudança do projeto, quantas frentes...)
-
-### 2.2. Dados (Complementares)
-
-Dados Qualitativos
-- Entende o porque do comportamento do usuário a partir da observação do mesmo
-
-Como medir:
-- Qualaroo - Ferramenta para pesquisas pequenas 
-- HeatMap - Mapa de calor
-    - Engajamento
-    - Ações
-    - Local de atenção do usuário
-    - scroll map
-    - Sumo (Exemplo de ferramenta)
-
-Dados quantitativos - ISO 25010 (Qualidade em uso)
-- Effectiveness
-- Efficiency
-- Satisfaction
-- Usefulness
-- Trust
-- Pleasure
-- Comfort
-- Freedom from risk
-- Context coverage
-
-Qualidade em uso é basicamente o resultado de algumas características que se derivam em algumas métricas, tais como:
-- Functionality
-- Reability
-- Usability
-- Efficiency 
+(movido para: https://gitlab.com/lappis-unb/experimentacao-continua/wikis/TestAB)
 
 # 3. Comentários sobre a leitura dos papers
 
