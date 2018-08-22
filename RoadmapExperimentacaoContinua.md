@@ -25,10 +25,12 @@
       * https://gitlab.com/lappis-unb/experimentacao-continua/issues/3
 
 - 1.2 Organizar repositório para Experimentação Contínua (definir GitLab ou GitHub)
-  * **Issue**: Estudar o pipeline de desenvolvimento do repositório do Promova
-     * **Descrição**: Entender como está funcionando o pipeline do projeto do Promova para uma possível adaptação.
-  * **Issue**: Definir junto com o time a automatização do pipeline para Experimentação Contínua
-      * **Descrição**: Após o estudo das ferramentas, definir uma possível atualização do pipeline para suporte da experimentação contínua juntamente com o time.
+  * **Issue**: ~~Estudar o pipeline de desenvolvimento do repositório do Promova~~
+     * **Descrição**: ~~Entender como está funcionando o pipeline do projeto do Promova para uma possível adaptação.~~
+     * Não precisamos de issue aqui, isso é parte das outras issues relacionadas ao pipeline, estudar é um pré-requisito para o trabalho.
+  * **Issue**: ~~Definir junto com o time a automatização do pipeline para Experimentação Contínua~~
+      * **Descrição**: ~~Após o estudo das ferramentas, definir uma possível atualização do pipeline para suporte da experimentação contínua juntamente com o time.~~
+      * https://gitlab.com/lappis-unb/experimentacao-continua/issues/4
   * **Issue**: Modificar pipeline para se adaptar à Experimentação Contínua
       * **Descrição**: Adaptar o pipeline para suporte das ferramentas que serão utilizadas na fase da experimentação contínua.
 
