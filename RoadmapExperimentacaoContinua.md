@@ -11,9 +11,10 @@
 # 1. Roadmap do DevOps para experimentação contínua
 
 - 1.1 Investigar ferramenta para realizar teste estatístico
-  * **Issue**: Finalizar instalação do Rancher 2 com Kubernetes
-     * **Descrição**: Finalizar a instalação do rancher 2 e a migração dos serviços para o novo ambiente.
-  * **Issue**: Estudar funcionamento do Kubernetes com foco em Testes A/B
+  * **Issue**: ~~Finalizar instalação do Rancher 2 com Kubernetes~~
+     * **Descrição**: ~~Finalizar a instalação do rancher 2 e a migração dos serviços para o novo ambiente.
+  * **Issue**: Estudar funcionamento do Kubernetes com foco em Testes A/B~~
+     * https://gitlab.com/lappis-unb/experimentacao-continua/issues/1
      * **Descrição**:  Estudar o que o Kubernetes fornece para a estruturação e utilização dos Testes A/B diretamente na infra.
   * **Issue**: Estudar outras possibilidades além do Kubernetes e compará-las
      * **Descrição**: Pesquisar e estudar outras possibilidades além do Kubenetes + Rancher 2 que facilitam a aplicação da Experimentação Contínua. 
