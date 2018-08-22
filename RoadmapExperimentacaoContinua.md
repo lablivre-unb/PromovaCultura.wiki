@@ -1,6 +1,6 @@
 # Sumário
 
-**ATENÇÂO** mudamos de casa: https://gitlab.com/lappis-unb/experimentacao-continua
+**ATENÇÂO** mudamos para https://gitlab.com/lappis-unb/experimentacao-continua
 
 1. [Roadmap do DevOps para experimentação contínua](#1-roadmap-do-devops-para-experimentação-contínua)
 2. [Estudo teste A/B](#2-estudo-teste-ab)
