@@ -4,8 +4,9 @@
 * https://colorlib.com/polygon/adminator/index.html
 * https://colorlib.com/polygon/sufee/index.html
 * https://colorlib.com/polygon/gentelella/index.html
-* http://atlaspolitico.com.br/
-* http://radarparlamentar.polignu.org/plenaria/sen/PLS-00098-2002/
+* https://www.behance.net/gallery/52603575/A-CHART-A-DAY
 * https://www.behance.net/gallery/62975307/Media-Economy-Report-Vol12
 * https://www.behance.net/gallery/55788467/ERGO-Hestia-Annual-Report-Network-Data-visualization
+* http://atlaspolitico.com.br/
+* http://radarparlamentar.polignu.org/plenaria/sen/PLS-00098-2002/
 * https://www.toptal.com/designers/data-visualization/data-visualization-best-practices
