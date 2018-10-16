@@ -1,0 +1,11 @@
+* http://pantheon.media.mit.edu
+* https://www.nytimes.com/interactive/2014/upshot/buy-rent-calculator.html?_r=0
+* http://www.visualcapitalist.com/interactive-mapping-flow-international-trade/
+* https://colorlib.com/polygon/adminator/index.html
+* https://colorlib.com/polygon/sufee/index.html
+* https://colorlib.com/polygon/gentelella/index.html
+* http://atlaspolitico.com.br/
+* http://radarparlamentar.polignu.org/plenaria/sen/PLS-00098-2002/
+* https://www.behance.net/gallery/62975307/Media-Economy-Report-Vol12
+* https://www.behance.net/gallery/55788467/ERGO-Hestia-Annual-Report-Network-Data-visualization
+* https://www.toptal.com/designers/data-visualization/data-visualization-best-practices
