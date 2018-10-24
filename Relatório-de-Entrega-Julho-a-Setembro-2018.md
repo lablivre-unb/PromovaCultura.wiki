@@ -4,12 +4,11 @@
 
 ## Objetivos
 
-O principais objetivos foram ...
-
+O principais objetivos foram a criação, ajustes de evolução de protótipos, o estudo de novas tecnologias e a organização interna da equipe.
 
 1. Desenvolver protótipos para apresentar visão transversal da cultura;
-2. Testar e definir tecnologias para apresentação de gráficos;
-3. Listar todos os protótipos em uma página principal;
+2. Estudar, testar e definir tecnologias para apresentação das informações
+3. Evoluir a página principal do PromovaCultura
 4. Organizar internamente a equipe.
 
 ## Descrição dos objetivos
@@ -61,6 +60,6 @@ O principais objetivos foram ...
 
 ## Materiais Gerados
 
-- [PromovaCultura](https://lappis-unb.github.io/PromovaCultura/)
+- [Biblioteca De Protótipos](https://lappis-unb.github.io/PromovaCultura/)
 - [Modos de interação com os mapas (#24)](https://github.com/lappis-unb/PromovaCultura/files/2160189/Interacao.com.os.mapas.pdf)
 - [Visualização mobile para segmentos por ano](https://github.com/lappis-unb/PromovaCultura/files/2419835/arquivo.editavel.inkscape.zip)
