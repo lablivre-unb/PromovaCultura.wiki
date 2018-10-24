@@ -30,6 +30,7 @@ O principais objetivos foram ...
 
 2. Testar e definir tecnologias para apresentação de gráficos
 
+- Echarts
 
 3. Listar todos os protótipos em uma página principal
    - Criação de página no Github Pages
