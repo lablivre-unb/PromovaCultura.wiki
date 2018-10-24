@@ -7,9 +7,9 @@
 O principais objetivos foram ...
 
 1. Desenvolver protótipos para apresentar visão transversal da cultura;
-2- Testar e definir tecnologias para apresentação de gráficos;
-3- Listar todos os protótipos em uma página principal;
-4- Apresentar protótipos para o Minc.
+2. Testar e definir tecnologias para apresentação de gráficos;
+3. Listar todos os protótipos em uma página principal;
+4. Apresentar protótipos para o Minc.
 
 ## Funcionalidades
 
