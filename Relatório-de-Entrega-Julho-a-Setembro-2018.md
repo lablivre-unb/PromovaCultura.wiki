@@ -16,26 +16,26 @@ O principais objetivos foram a criação, ajustes e evolução de protótipos, e
 
 1. Desenvolver protótipos para apresentar visão transversal da cultura
 
-     - Índice de Saúde com Funil
+  - Índice de Saúde com Funil
 	- Ajustes de design visual e experiência de usuário (#74, #75)
 
-     - Mapa de calor - Quantidade de projetos, proponentes e incentivadores
+  - Mapa de calor - Quantidade de projetos, proponentes e incentivadores
 	- Melhoras nos ícones internos ao mapa (#99)
 	- Ajustes nos filtros e legendas existentes (#98, #96, #141)
 	- Ajustes de design visual e experiência de usuário (#24, #128, #121, #126, #70, #59, #141, #168)
 
-     - Projetos e Segmentos por ano 
+  - Projetos e Segmentos por ano 
 	- Criação do gráfico (#136, #142)
 	- Propostas de design visual e experiência de usuário  (#144)
 	- Ajustes de design visual e experiência de usuário (#142, #152, #168, #160)
 	- Proposta para design visual e experiência de usuário em versão mobile (#163) 
 
-     - Deslocamento de projetos por estados e dentro do estado 
+  - Deslocamento de projetos por estados e dentro do estado 
 	- Definição inicial do protótipo (#136)
 	- Propostas de design visual e experiência de usuário (#143)
 	- Ajustes de design visual e experiência de usuário (#168)
 
-     - Acesso gratuito por área/segmento 
+  - Acesso gratuito por área/segmento 
 	- Definição inicial do protótipo (#136. #155)
 	- Propostas de design visual e experiência de usuário (#143)
 	- Definição de instrução de uso (#154)
