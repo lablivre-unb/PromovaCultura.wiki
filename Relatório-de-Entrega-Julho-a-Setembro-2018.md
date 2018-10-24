@@ -6,14 +6,14 @@
 
 O principais objetivos foram ...
 
-1. Desenvolver protótipos para apresentar visão transversal da cultura;
+1. Desenvolver mais opções de protótipos para apresentar visão transversal da cultura;
 2. Testar e definir tecnologias para apresentação de gráficos;
 3. Listar todos os protótipos em uma página principal;
 4. Apresentar protótipos para o Minc.
 
 ## Funcionalidades
 
-1- Desenvolver protótipos para apresentar visão transversal da cultura
+1. Desenvolver mais opções de protótipos para apresentar visão transversal da cultura
 
   - Índice de Saúde com Funil;
   - Mapa de calor - Quantidade de projetos, proponentes e incentivadores
