@@ -28,16 +28,16 @@ O principais objetivos foram ...
      - Proposta para interface mobile do protótipo Projetos e Segmentos por ano.
    
 
-2- Testar e definir tecnologias para apresentação de gráficos
+2. Testar e definir tecnologias para apresentação de gráficos
 
 
-3- Listar todos os protótipos em uma página principal
+3. Listar todos os protótipos em uma página principal
    - Criação de página no Github Pages
    - Organização dos objetos que compõe a página
    - Design visual da página
 
 
-4- Apresentar protótipos para o Minc.
+4. Apresentar protótipos para o Minc.
 
 
 ## Documentos Gerados
