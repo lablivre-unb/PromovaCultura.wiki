@@ -65,5 +65,5 @@ O principais objetivos foram ...
 
 ## Documentos Gerados
 
-- [Modos de interação com os mapas (#24)] {https://github.com/lappis-unb/PromovaCultura/files/2160189/Interacao.com.os.mapas.pdf}
-- [Visualização mobile para segmentos por ano]{https://github.com/lappis-unb/PromovaCultura/files/2419835/arquivo.editavel.inkscape.zip}
+- [Modos de interação com os mapas (#24)](https://github.com/lappis-unb/PromovaCultura/files/2160189/Interacao.com.os.mapas.pdf)
+- [Visualização mobile para segmentos por ano](https://github.com/lappis-unb/PromovaCultura/files/2419835/arquivo.editavel.inkscape.zip)
