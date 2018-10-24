@@ -10,13 +10,12 @@ O principais objetivos foram ...
 1. Desenvolver protótipos para apresentar visão transversal da cultura;
 2. Testar e definir tecnologias para apresentação de gráficos;
 3. Listar todos os protótipos em uma página principal;
-4. Apresentar protótipos para o Minc.
-5. Organizar internamente a equipe
+4. Organizar internamente a equipe.
 
 ## Descrição dos objetivos
 
 
-1- Desenvolver protótipos para apresentar visão transversal da cultura
+1. Desenvolver protótipos para apresentar visão transversal da cultura
 
   - Índice de Saúde com Funil;
 	- Ajustes de design visual e experiência de usuário (#74, #75)
@@ -44,23 +43,19 @@ O principais objetivos foram ...
 	- Ajustes de design visual e experiência de usuário (#168, #167)
    
 
-2- Estudar, testar e definir tecnologias para apresentação das informações
+2. Estudar, testar e definir tecnologias para apresentação das informações
 
 - Efeitos Visuais (#72)
 - Bibliotecas (#155)
 - Visualização Mobile (#163)	 	
 
 
-3- Evolução da página principal do PromovaCultura
+3. Evolução da página principal do PromovaCultura
 
    - Organização dos objetos que compõe a página (#91, #162)
    - Design visual da página (#124)
 
-
-4- Apresentar protótipos para o Minc.
-
-
-5. Organizar internamente a equipe
+4. Organizar internamente a equipe
  	- Componentizar/Refatorar objetos de interface (#105, #101)
 	- Organização do repositório (#111)
 
