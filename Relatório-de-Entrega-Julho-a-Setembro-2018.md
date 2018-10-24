@@ -45,6 +45,7 @@ O principais objetivos foram ...
    
 
 2- Estudar, testar e definir tecnologias para apresentação das informações
+
 	- Efeitos Visuais (#72)
 	- Bibliotecas (#155)
 	- Visualização Mobile (#163)	 	
