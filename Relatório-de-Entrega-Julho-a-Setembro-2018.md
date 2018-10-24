@@ -11,7 +11,7 @@ O principais objetivos foram ...
 
 ## Funcionalidades
 
-1. Estabilização do Ambiente
+1. 
 - 
 
 ## Documentos Gerados
