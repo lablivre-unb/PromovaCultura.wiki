@@ -17,7 +17,7 @@ O principais objetivos foram ...
 
 1. Desenvolver protótipos para apresentar visão transversal da cultura
 
-  - Índice de Saúde com Funil;
+  - Índice de Saúde com Funil
 	- Ajustes de design visual e experiência de usuário (#74, #75)
 
   - Mapa de calor - Quantidade de projetos, proponentes e incentivadores
