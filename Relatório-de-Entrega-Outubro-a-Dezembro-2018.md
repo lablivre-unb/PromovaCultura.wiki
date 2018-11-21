@@ -3,14 +3,14 @@
 (Exemplos de texto comentados no MD)
 
 ## Objetivos
-<!--
-O principais objetivos foram ajustes, evolução e criação de protótipos. Além de estudos sobre novas tecnologias e organização interna da equipe.
+
+1. Concluir protótipos 
 
 1. Desenvolver protótipos para apresentar visão transversal da cultura;
 2. Estudar, testar e definir tecnologias para apresentação das informações;
 3. Evoluir a página principal do PromovaCultura;
 4. Organizar internamente a equipe.
--->
+
 ## Descrição dos objetivos
 
 <!--
