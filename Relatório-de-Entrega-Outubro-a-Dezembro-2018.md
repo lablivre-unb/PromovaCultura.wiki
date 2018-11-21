@@ -1,7 +1,5 @@
 [Issue 212](https://github.com/lappis-unb/PromovaCultura/issues/212)
 
-(Exemplos de texto comentados no MD)
-
 ## Objetivos
 
 1. Concluir protótipos 
