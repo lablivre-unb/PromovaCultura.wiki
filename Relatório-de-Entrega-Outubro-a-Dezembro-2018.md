@@ -1,5 +1,15 @@
 [Issue 212](https://github.com/lappis-unb/PromovaCultura/issues/212)
 
+## Avanços/Resultados
+
+Durante o período, foram feitas melhorias e avanços nos protótipos já existentes, além de estudos relacionados a usabilidade dos mesmos. Somando a isso, foi feita uma análise extensa relacionada ao portal "comparar" existente no portal da lei rouanet (http://sistemas.cultura.gov.br/comparar/salicnet/salicnet.php), a qual resultou em uma planilha de comparação entre os protótipos do PromovaCultura já existentes, com os relatórios contidos no "comparar". 
+
+> Inserir imagem da planilha ?
+
+Tomando como base os resultados da análise, foi identificado que o relatório [CAPTAÇÃO DE RECURSO POR UF - DESDE 1992](http://sistemas.cultura.gov.br/comparar/grid_Proponente_Captacao_UF/grid_Proponente_Captacao_UF.php), seria o mais próximo das já existentes, e com isso, foi desenvolvida uma nova visualização [Mapa de Captação](https://lappis-unb.github.io/PromovaCultura/vuejs.html#/proponent-map), contendo as dimensões do relatório escolhido.
+
+> Inserir imagem do relatório
+
 ## Objetivos
 O objetivo desta release foi iniciar a transição dos estudos de protótipos de visualização para a adaptação dos relatórios do portal Comparar.
 
@@ -15,7 +25,7 @@ O objetivo desta release foi iniciar a transição dos estudos de protótipos de
    - Incrementar página principal da biblioteca de protótipos ([#181](https://github.com/lappis-unb/PromovaCultura/issues/181))
 
 2. Avaliação de usabilidade intrínseca dos protótipos
-   - Revisão de protótipos de acordom as normas de acessibilidade do Governo Federal e do W3C ([#193](https://github.com/lappis-unb/PromovaCultura/issues/193))
+   - Revisão de protótipos de acordo com as normas de acessibilidade do Governo Federal e do W3C ([#193](https://github.com/lappis-unb/PromovaCultura/issues/193))
    - Avaliação heurística da versão Desktop dos protótipos ([#202](https://github.com/lappis-unb/PromovaCultura/issues/202))
    - Avaliação heurística da versão Mobile dos protótipos ([#210](https://github.com/lappis-unb/PromovaCultura/issues/210))
    - Estudo sobre melhores formas de disposição de ícones do mapa ([#106](https://github.com/lappis-unb/PromovaCultura/issues/106))
