@@ -24,7 +24,7 @@ O objetivo desta release foi iniciar a transição dos estudos de protótipos de
    - Análise de todos os relatórios disponíveis no portal Comparar ([#191](https://github.com/lappis-unb/PromovaCultura/issues/191))
    - Identificar relatórios do Comparar mais próximos aos protótipos criados pela equipe ([#200](https://github.com/lappis-unb/PromovaCultura/issues/200))
    - Início da adaptação do relatório "Proponente - Captação de recursos por UF" ([#209](https://github.com/lappis-unb/PromovaCultura/issues/209) e [#217](https://github.com/lappis-unb/PromovaCultura/issues/217))
-   - Mapeamento de mudanças necessárias na API para suportar o relatório "Proponente - Captação de recursos por UF" ((#219](https://github.com/lappis-unb/PromovaCultura/issues/219))
+   - Mapeamento de mudanças necessárias na API para suportar o relatório "Proponente - Captação de recursos por UF" ([#219](https://github.com/lappis-unb/PromovaCultura/issues/219))
 
 ## Materiais Gerados
 - [Visualização mobile para deslocamento](https://github.com/lappis-unb/PromovaCultura/files/2572058/mobile_grafo_deslocamento.zip)
