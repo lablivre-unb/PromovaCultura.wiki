@@ -1,30 +1,32 @@
 [Issue 212](https://github.com/lappis-unb/PromovaCultura/issues/212)
 
 ## Objetivos
+O objetivo desta release foi iniciar a transição dos estudos de protótipos de visualização para a adaptação dos relatórios do portal Comparar.
 
-1. Concluir protótipos 
-2. Estudo
-3. Comparar.
+1. Concluir protótipos iniciados na fase de estudos 
+2. Avaliação de usabilidade intrínseca dos protótipos
+3. Análise do portal Comparar e início da adaptação dos relatórios.
 
 ## Descrição dos objetivos
 
-1. Concluir protótipos
-   - Incrementar página principal (#181)
-   - Redefinir contrastes da paleta de cores da plataforma (#192)
-
-2. Estudo
+1. Concluir protótipos iniciados na fase de estudos
    - Estudo Mobile para protótipo de deslocamento (#161)
-   - Normas de acessibilidade (#193)
-   - Avaliação heurística - Desktop (#202)
-   - Avaliação heurística - Mobile (#210)
+   - Redefinir contrastes da paleta de cores da plataforma (#192)
+   - Incrementar página principal da biblioteca de protótipos (#181)
+
+2. Avaliação de usabilidade intrínseca dos protótipos
+   - Revisão de protótipos de acordom as normas de acessibilidade do Governo Federal e do W3C (#193)
+   - Avaliação heurística da versão Desktop dos protótipos (#202)
+   - Avaliação heurística da versão Mobile dos protótipos (#210)
    - Estudo sobre melhores formas de disposição de ícones do mapa (#106)
 
-3. Comparar.
-   - Estudar comparar (#191)
-   - Identificar relatórios do Comparar mais próximas às nossas (#202)
+3. Análise do portal Comparar e início da adaptação dos relatórios
+   - Análise de todos os relatórios disponíveis no portal Comparar (#191)
+   - Identificar relatórios do Comparar mais próximos aos protótipos criados pela equipe (#202)
+   - Início da adaptação do relatório "Proponente - Captação de recursos por UF" (#209 e #217)
+   - Mapeamento de mudanças necessárias na API para suportar o relatório "Proponente - Captação de recursos por UF" (#219)
 
 ## Materiais Gerados
-
 - [Visualização mobile para deslocamento](https://github.com/lappis-unb/PromovaCultura/files/2572058/mobile_grafo_deslocamento.zip)
 - [Biblioteca De Protótipos](https://lappis-unb.github.io/PromovaCultura/)
 - [Planilha de comparação - Comparar x PromovaCultura](https://docs.google.com/spreadsheets/d/1HjrNITQ8EGYVrMCxTMUh14Ogyaxum5WVYP4jVDwki4o/edit#gid=617071560)
