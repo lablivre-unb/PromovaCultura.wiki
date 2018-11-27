@@ -28,7 +28,10 @@ Finalizamos algumas pendências da release anterior que eram importantes para co
 
 **2. Avaliação de usabilidade intrínseca dos protótipos**
 
-Visto que a partir desta release os protótipos começariam a ser adaptados para visualizações em ambiente de produção,  realizamos uma série de estudos de usabilidade e acessibilidade para identificar possíveis problemas de experiência que precisariam ser corrigidos antes da entrada em produção. Além disso, as visualizações precisam atender os padrões governamentais de acessibilidade tanto para a versão desktop quanto para a versão mobile. Todos os problemas foram mapeados em issues, conforme mencionado acima. Do ponto de vista interno do Laboratório, essas atividades permitiram um primeiro contato dos bolsistas de design com atividades de avaliação de usabilidade.
+Visto que a partir desta release os protótipos começariam a ser adaptados para visualizações em ambiente de produção,  realizamos uma série de estudos de usabilidade e acessibilidade para identificar possíveis problemas de experiência que precisariam ser corrigidos antes da entrada em produção. 
+
+Além disso, as visualizações precisam atender os padrões governamentais de acessibilidade tanto para a versão desktop quanto para a versão mobile. Todos os problemas foram mapeados em issues, conforme mencionado acima. Do ponto de vista interno do Laboratório, essas atividades permitiram um primeiro contato dos bolsistas de design com atividades de avaliação de usabilidade.
+
    - Revisão de protótipos de acordo com as normas de acessibilidade do Governo Federal e do W3C ([#193](https://github.com/lappis-unb/PromovaCultura/issues/193))
    - Redefinir contrastes da paleta de cores da plataforma ([#192](https://github.com/lappis-unb/PromovaCultura/issues/192))
    - Avaliação heurística da versão Desktop dos protótipos ([#202](https://github.com/lappis-unb/PromovaCultura/issues/202))
