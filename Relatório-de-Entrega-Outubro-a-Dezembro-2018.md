@@ -1,7 +1,14 @@
 [Issue 212](https://github.com/lappis-unb/PromovaCultura/issues/212)
 
-## Avanços/Resultados
+## Objetivo
+Esta release iniciou a transição dos estudos de protótipos de visualização para a adaptação dos relatórios do portal Comparar.
 
+## Atividades realizadas
+1. Concluir protótipos iniciados na fase de estudos 
+2. Avaliação de usabilidade intrínseca dos protótipos
+3. Análise do portal Comparar e início da adaptação dos relatórios.
+
+## Avanços/Resultados
 Durante o período, foram feitas melhorias e avanços nos protótipos já existentes, além de estudos relacionados a usabilidade dos mesmos. Somando a isso, foi feita uma análise extensa relacionada ao portal "comparar" existente no portal da lei rouanet (http://sistemas.cultura.gov.br/comparar/salicnet/salicnet.php), a qual resultou em uma planilha de comparação entre os protótipos do PromovaCultura já existentes, com os relatórios contidos no "comparar". 
 
 > Inserir imagem da planilha ?
@@ -10,14 +17,9 @@ Tomando como base os resultados da análise, foi identificado que o relatório [
 
 > Inserir imagem do relatório
 
-## Objetivos
-O objetivo desta release foi iniciar a transição dos estudos de protótipos de visualização para a adaptação dos relatórios do portal Comparar.
 
-1. Concluir protótipos iniciados na fase de estudos 
-2. Avaliação de usabilidade intrínseca dos protótipos
-3. Análise do portal Comparar e início da adaptação dos relatórios.
 
-## Descrição dos objetivos
+## Descrição das atividades
 
 1. Concluir protótipos iniciados na fase de estudos
    - Estudo Mobile para protótipo de deslocamento ([#161](https://github.com/lappis-unb/PromovaCultura/issues/161))
