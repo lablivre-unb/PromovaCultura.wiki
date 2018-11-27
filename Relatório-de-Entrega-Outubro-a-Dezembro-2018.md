@@ -9,31 +9,38 @@ Esta release iniciou a transição dos estudos de protótipos de visualização 
 3. Análise do portal Comparar e início da adaptação dos relatórios.
 
 ## Avanços/Resultados
-
-Durante o período, foram feitas melhorias e avanços nos protótipos já existentes, além de estudos relacionados a usabilidade dos mesmos. Somando a isso, foi feita uma análise extensa relacionada ao portal "comparar" existente no portal da lei rouanet (http://sistemas.cultura.gov.br/comparar/salicnet/salicnet.php), a qual resultou em uma planilha de comparação entre os protótipos do PromovaCultura já existentes, com os relatórios contidos no "comparar".
-
-> Inserir imagem da planilha ?
-
-Tomando como base os resultados da análise, foi identificado que o relatório [CAPTAÇÃO DE RECURSO POR UF - DESDE 1992](http://sistemas.cultura.gov.br/comparar/grid_Proponente_Captacao_UF/grid_Proponente_Captacao_UF.php), seria o mais próximo das já existentes, e com isso, foi desenvolvida uma nova visualização [Mapa de Captação](https://lappis-unb.github.io/PromovaCultura/vuejs.html#/proponent-map), contendo as dimensões do relatório escolhido.
+Tomando como base os resultados da análise, foi identificado que o relatório [CAPTAÇÃO DE RECURSO POR UF - DESDE 1992](http://sistemas.cultura.gov.br/comparar/grid_Proponente_Captacao_UF/grid_Proponente_Captacao_UF.php), seria o mais viável com base nos dados disponíveis na API do SALIC, bem como com os protótipos já criados. 
 
 > Inserir imagem do relatório
 
+Com isso, foi desenvolvida uma nova visualização [Mapa de Captação](https://lappis-unb.github.io/PromovaCultura/vuejs.html#/proponent-map), contendo as dimensões do relatório escolhido. Também identificamos os relatórios de [Projetos apresentados por ano, região e uf](http://sistemas.cultura.gov.br/comparar/grid_Comparativo_Apresentacao_PorAno_Regiao_UF/grid_Comparativo_Apresentacao_PorAno_Regiao_UF.php), [Projetos apresentados por ano, área e segmento cultural](http://sistemas.cultura.gov.br/comparar/grid_Comparativo_Apresentacao_PorAno_Area_Segmento/grid_Comparativo_Apresentacao_PorAno_Area_Segmento.php) e [Projetos apresentados por ano, região e uf, área e segmento cultural](http://sistemas.cultura.gov.br/comparar/grid_Comparativo_Apresentacao_PorAno_Regiao_UF_Area_Segmento/grid_Comparativo_Apresentacao_PorAno_Regiao_UF_Area_Segmento.php) como os próximos a serem adaptados.
+
+Em paralelo, a análise de usabilidade identificou algumas dezenas de problemas, sobretudo relacionados à clareza de compreensão dos detalhes como rótulos e legendas. Estes problemas foram priorizados ([#204](https://github.com/lappis-unb/PromovaCultura/issues/204), [#205](https://github.com/lappis-unb/PromovaCultura/issues/205), [#206](https://github.com/lappis-unb/PromovaCultura/issues/206), [#207](https://github.com/lappis-unb/PromovaCultura/issues/207) e [#208](https://github.com/lappis-unb/PromovaCultura/issues/208)) e serão resolvidos à medida que os protótipos forem adaptados à novas visualizações.
 
 
 ## Descrição das atividades
 
-1. Concluir protótipos iniciados na fase de estudos
+**1. Concluir protótipos iniciados na fase de estudos**
+
+Finalizamos algumas pendências da release anterior que eram importantes para considerar que a etapa de prototipagem estava conluída de fato.
    - Estudo Mobile para protótipo de deslocamento ([#161](https://github.com/lappis-unb/PromovaCultura/issues/161))
-   - Redefinir contrastes da paleta de cores da plataforma ([#192](https://github.com/lappis-unb/PromovaCultura/issues/192))
    - Incrementar página principal da biblioteca de protótipos ([#181](https://github.com/lappis-unb/PromovaCultura/issues/181))
 
-2. Avaliação de usabilidade intrínseca dos protótipos
+**2. Avaliação de usabilidade intrínseca dos protótipos**
+
+Visto que a partir desta release os protótipos começariam a ser adaptados para visualizações em ambiente de produção,  realizamos uma série de estudos de usabilidade e acessibilidade para identificar possíveis problemas de experiência que precisariam ser corrigidos antes da entrada em produção. Além disso, as visualizações precisam atender os padrões governamentais de acessibilidade tanto para a versão desktop quanto para a versão mobile. Todos os problemas foram mapeados em issues, conforme mencionado acima. Do ponto de vista interno do Laboratório, essas atividades permitiram um primeiro contato dos bolsistas de design com atividades de avaliação de usabilidade.
    - Revisão de protótipos de acordo com as normas de acessibilidade do Governo Federal e do W3C ([#193](https://github.com/lappis-unb/PromovaCultura/issues/193))
+   - Redefinir contrastes da paleta de cores da plataforma ([#192](https://github.com/lappis-unb/PromovaCultura/issues/192))
    - Avaliação heurística da versão Desktop dos protótipos ([#202](https://github.com/lappis-unb/PromovaCultura/issues/202))
    - Avaliação heurística da versão Mobile dos protótipos ([#210](https://github.com/lappis-unb/PromovaCultura/issues/210))
    - Estudo sobre melhores formas de disposição de ícones do mapa ([#106](https://github.com/lappis-unb/PromovaCultura/issues/106))
 
-3. Análise do portal Comparar e início da adaptação dos relatórios
+**3. Análise do portal Comparar e início da adaptação dos relatórios**
+
+Esta atividade foi o cerne da entrega. Fizemos um longo trabalho de análise do portal Comparar para entender o tamanho do escopo e o conteúdo dos relatórios. Em seguida, fizemos a correspondência entre o portal Comparar e a realidade do material do Promova Cultura: tanto a API do SALIC quanto os protótipos de visualização disponíveis. O intuito foi de encontrar quais relatórios poderíamos adaptar e disponibilizar no tempo mais curto possível.
+
+Depois da análise concluímos que nenhum relatório do portal Comparar tem dados 100% disponíveis na API. Optamos por ajustar a visualização primeiro e evoluir a API em seguida.
+
    - Análise de todos os relatórios disponíveis no portal Comparar ([#191](https://github.com/lappis-unb/PromovaCultura/issues/191))
    - Identificar relatórios do Comparar mais próximos aos protótipos criados pela equipe ([#200](https://github.com/lappis-unb/PromovaCultura/issues/200))
    - Início da adaptação do relatório "Proponente - Captação de recursos por UF" ([#209](https://github.com/lappis-unb/PromovaCultura/issues/209) e [#217](https://github.com/lappis-unb/PromovaCultura/issues/217))
