@@ -1,7 +1,8 @@
 [Issue 212](https://github.com/lappis-unb/PromovaCultura/issues/212)
 
 ## Objetivo
-Esta release iniciou a transição dos estudos de protótipos de visualização para a adaptação dos relatórios do portal Comparar.
+Conforme acordado com os gestores da SEFIC, o foco da frente de visualização de dados até o final do projeto é a adaptação de todos os relatórios disponíveis no [Portal Comparar](http://sistemas.cultura.gov.br/comparar/salicnet/salicnet.php). 
+Esta release iniciou a transição dos estudos de protótipos de visualização para a adaptação dos primeiros relatórios do portal Comparar.
 
 ## Atividades realizadas
 1. Concluir protótipos iniciados na fase de estudos 
