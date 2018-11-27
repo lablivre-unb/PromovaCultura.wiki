@@ -9,7 +9,8 @@ Esta release iniciou a transição dos estudos de protótipos de visualização 
 3. Análise do portal Comparar e início da adaptação dos relatórios.
 
 ## Avanços/Resultados
-Durante o período, foram feitas melhorias e avanços nos protótipos já existentes, além de estudos relacionados a usabilidade dos mesmos. Somando a isso, foi feita uma análise extensa relacionada ao portal "comparar" existente no portal da lei rouanet (http://sistemas.cultura.gov.br/comparar/salicnet/salicnet.php), a qual resultou em uma planilha de comparação entre os protótipos do PromovaCultura já existentes, com os relatórios contidos no "comparar". 
+
+Durante o período, foram feitas melhorias e avanços nos protótipos já existentes, além de estudos relacionados a usabilidade dos mesmos. Somando a isso, foi feita uma análise extensa relacionada ao portal "comparar" existente no portal da lei rouanet (http://sistemas.cultura.gov.br/comparar/salicnet/salicnet.php), a qual resultou em uma planilha de comparação entre os protótipos do PromovaCultura já existentes, com os relatórios contidos no "comparar".
 
 > Inserir imagem da planilha ?
 
