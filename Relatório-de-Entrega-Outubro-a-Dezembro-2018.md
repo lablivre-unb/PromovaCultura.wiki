@@ -12,7 +12,8 @@ Esta release iniciou a transição dos estudos de protótipos de visualização 
 ## Avanços/Resultados
 Tomando como base os resultados da análise que fizemos do portal Comparar, foi identificado que o relatório [CAPTAÇÃO DE RECURSO POR UF - DESDE 1992](http://sistemas.cultura.gov.br/comparar/grid_Proponente_Captacao_UF/grid_Proponente_Captacao_UF.php), seria o mais viável com base nos dados disponíveis na API do SALIC, bem como com os protótipos já criados. 
 
-> Inserir imagem do relatório
+https://user-images.githubusercontent.com/13748586/49373419-3f047300-f6e5-11e8-8e57-52c1ae43164e.png
+> Relatório de análise do portal Comparar
 
 Com isso, foi desenvolvida uma nova visualização [Mapa de Captação](https://lappis-unb.github.io/PromovaCultura/vuejs.html#/proponent-map), contendo as dimensões do relatório escolhido. Também identificamos os relatórios de [Projetos apresentados por ano, região e uf](http://sistemas.cultura.gov.br/comparar/grid_Comparativo_Apresentacao_PorAno_Regiao_UF/grid_Comparativo_Apresentacao_PorAno_Regiao_UF.php), [Projetos apresentados por ano, área e segmento cultural](http://sistemas.cultura.gov.br/comparar/grid_Comparativo_Apresentacao_PorAno_Area_Segmento/grid_Comparativo_Apresentacao_PorAno_Area_Segmento.php) e [Projetos apresentados por ano, região e uf, área e segmento cultural](http://sistemas.cultura.gov.br/comparar/grid_Comparativo_Apresentacao_PorAno_Regiao_UF_Area_Segmento/grid_Comparativo_Apresentacao_PorAno_Regiao_UF_Area_Segmento.php) como os próximos a serem adaptados.
 
