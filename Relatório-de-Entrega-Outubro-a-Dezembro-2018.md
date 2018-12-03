@@ -10,7 +10,7 @@ Esta release iniciou a transição dos estudos de protótipos de visualização 
 3. Análise do portal Comparar e início da adaptação dos relatórios.
 
 ## Avanços/Resultados
-Tomando como base os resultados da análise, foi identificado que o relatório [CAPTAÇÃO DE RECURSO POR UF - DESDE 1992](http://sistemas.cultura.gov.br/comparar/grid_Proponente_Captacao_UF/grid_Proponente_Captacao_UF.php), seria o mais viável com base nos dados disponíveis na API do SALIC, bem como com os protótipos já criados. 
+Tomando como base os resultados da análise que fizemos do portal Comparar, foi identificado que o relatório [CAPTAÇÃO DE RECURSO POR UF - DESDE 1992](http://sistemas.cultura.gov.br/comparar/grid_Proponente_Captacao_UF/grid_Proponente_Captacao_UF.php), seria o mais viável com base nos dados disponíveis na API do SALIC, bem como com os protótipos já criados. 
 
 > Inserir imagem do relatório
 
