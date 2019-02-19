@@ -6,7 +6,7 @@ API's utilizadas:
 
 **A API do SALIC oficial, na branch "lappis-homolog". Link: https://github.com/lappis-unb/salic-api/tree/lappis-homolog**
 
-**Protótipos que a utilizam: **
+**Protótipos que a utilizam**
 
 * Mapa de Calor
 * Deslocamentos
